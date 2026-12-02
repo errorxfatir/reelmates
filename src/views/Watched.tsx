@@ -28,6 +28,16 @@ export function WatchedView() {
   const stats = monthStats(entries, ym)
   const monthWatched = watchedAll.filter((entry) => entry.date.startsWith(ym))
   const visibleWatched = range === 'all' ? watchedAll : monthWatched
+  const watchedGroups = useMemo(() => {
+    const groups = new Map<string, typeof watchedAll>()
+    for (const entry of visibleWatched) {
+      const key = entry.date.slice(0, 7)
+      const bucket = groups.get(key)
+      if (bucket) bucket.push(entry)
+      else groups.set(key, [entry])
+    }
+    return [...groups.entries()]
+  }, [visibleWatched])
   const ratedAll = watchedAll.flatMap((entry) => entry.reactions.filter((reaction) => reaction.rating !== null))
   const averageAll = ratedAll.length
     ? Math.round((ratedAll.reduce((total, reaction) => total + (reaction.rating ?? 0), 0) / ratedAll.length) * 10) / 10
@@ -173,44 +183,56 @@ export function WatchedView() {
             }
           />
         ) : (
-          <ul className="watched-rows">
-            {visibleWatched.map((entry) => (
-              <li key={entry.id}>
-                <button type="button" className="watched-row" onClick={() => openEntry(entry.id)}>
-                  <span className="watched-poster">
-                    <Poster movie={entry} size="w185" />
-                  </span>
-                  <span className="watched-copy">
-                    <span className="watched-top">
-                      <strong>{entry.title}</strong>
-                      <span className="muted small">{formatLongDate(entry.date)}{entry.time ? ` · ${formatTime(entry.time)}` : ''}</span>
-                    </span>
-                    <span className="watched-meta">
-                      {entry.year ?? 'TBA'}
-                      {entry.runtime ? ` · ${runtimeLabel(entry.runtime)}` : ''}
-                      {entry.genres[0] ? ` · ${entry.genres[0]}` : ''}
-                      {reactionScore(entry.reactions) !== null ? ` · ★ ${reactionScore(entry.reactions)}/5` : ''}
-                    </span>
-                    {entry.notes && <span className="watched-note">“{entry.notes}”</span>}
-                    {entry.reactions.some((reaction) => reaction.note) && (
-                      <span className="watched-reactions">
-                        {entry.reactions
-                          .filter((reaction) => reaction.note)
-                          .map((reaction) => (
-                            <span key={reaction.user_id} className="watched-reaction">
-                              <Avatar user={reaction.user} size={18} />
-                              {reaction.note}
-                              {reaction.rating ? <Stars value={reaction.rating} readOnly size={10} /> : null}
+          <div className="watched-groups">
+            {watchedGroups.map(([groupYm, rows]) => (
+              <section key={groupYm} className="watched-group">
+                {range === 'all' && (
+                  <div className="watched-group-head">
+                    <h3>{monthLabel(groupYm)}</h3>
+                    <span className="muted small">{rows.length} film{rows.length === 1 ? '' : 's'}</span>
+                  </div>
+                )}
+                <ul className="watched-rows">
+                  {rows.map((entry) => (
+                    <li key={entry.id}>
+                      <button type="button" className="watched-row" onClick={() => openEntry(entry.id)}>
+                        <span className="watched-poster">
+                          <Poster movie={entry} size="w185" />
+                        </span>
+                        <span className="watched-copy">
+                          <span className="watched-top">
+                            <strong>{entry.title}</strong>
+                            <span className="muted small">{formatLongDate(entry.date)}{entry.time ? ` · ${formatTime(entry.time)}` : ''}</span>
+                          </span>
+                          <span className="watched-meta">
+                            {entry.year ?? 'TBA'}
+                            {entry.runtime ? ` · ${runtimeLabel(entry.runtime)}` : ''}
+                            {entry.genres[0] ? ` · ${entry.genres[0]}` : ''}
+                            {reactionScore(entry.reactions) !== null ? ` · ★ ${reactionScore(entry.reactions)}/5` : ''}
+                          </span>
+                          {entry.notes && <span className="watched-note">“{entry.notes}”</span>}
+                          {entry.reactions.some((reaction) => reaction.note) && (
+                            <span className="watched-reactions">
+                              {entry.reactions
+                                .filter((reaction) => reaction.note)
+                                .map((reaction) => (
+                                  <span key={reaction.user_id} className="watched-reaction">
+                                    <Avatar user={reaction.user} size={18} />
+                                    {reaction.note}
+                                    {reaction.rating ? <Stars value={reaction.rating} readOnly size={10} /> : null}
+                                  </span>
+                                ))}
                             </span>
-                          ))}
-                      </span>
-                    )}
-                  </span>
-                  <span className="watched-date">{formatDay(entry.date, { weekday: false, year: true })}</span>
-                </button>
-              </li>
+                          )}
+                        </span>
+                        <span className="watched-date">{formatDay(entry.date, { weekday: false, year: true })}</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ))}
-          </ul>
+          </div>
         )}
       </section>
     </div>

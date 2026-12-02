@@ -3049,6 +3049,30 @@ a {
   list-style: none;
   display: flex;
 }
+.watched-groups {
+  flex-direction: column;
+  gap: 28px;
+  display: flex;
+}
+.watched-group {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+.watched-group-head {
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 0 2px 9px;
+  display: flex;
+}
+.watched-group-head h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  font-size: 19px;
+}
 .watched-row {
   border: 1px solid var(--line);
   text-align: left;
