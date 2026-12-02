@@ -14,16 +14,20 @@ import {
   ymOf,
 } from '../lib/utils'
 import { PageHeader } from '../components/Shell'
-import { Avatar, EmptyState, Poster, Spinner, Stars } from '../components/ui'
+import { Avatar, EmptyState, Poster, Segmented, Spinner, Stars } from '../components/ui'
 import { Icon } from '../components/Icons'
+
+type WatchedRange = 'month' | 'all'
 
 export function WatchedView() {
   const { entries, members, loading, openEntry, navigate } = useApp()
   const [ym, setYm] = useState(() => ymOf(todayISO()))
+  const [range, setRange] = useState<WatchedRange>('month')
 
   const watchedAll = useMemo(() => sortByDate(entries.filter((entry) => entry.status === 'watched'), 'desc'), [entries])
   const stats = monthStats(entries, ym)
   const monthWatched = watchedAll.filter((entry) => entry.date.startsWith(ym))
+  const visibleWatched = range === 'all' ? watchedAll : monthWatched
   const ratedAll = watchedAll.flatMap((entry) => entry.reactions.filter((reaction) => reaction.rating !== null))
   const averageAll = ratedAll.length
     ? Math.round((ratedAll.reduce((total, reaction) => total + (reaction.rating ?? 0), 0) / ratedAll.length) * 10) / 10
@@ -43,15 +47,27 @@ export function WatchedView() {
         title="Watched"
         subtitle="Every film that made it past the credits, with the reactions you left each other."
         actions={
-          <div className="calendar-nav">
-            <button type="button" className="icon-button" onClick={() => setYm(addMonths(ym, -1))} aria-label="Previous month">
-              <Icon name="left" size={16} />
-            </button>
-            <span className="watching-month">{monthLabel(ym)}</span>
-            <button type="button" className="icon-button" onClick={() => setYm(addMonths(ym, 1))} aria-label="Next month">
-              <Icon name="right" size={16} />
-            </button>
-          </div>
+          <>
+            <Segmented
+              value={range}
+              onChange={setRange}
+              options={[
+                { value: 'month', label: 'By month' },
+                { value: 'all', label: 'All time' },
+              ]}
+            />
+            {range === 'month' && (
+              <div className="calendar-nav">
+                <button type="button" className="icon-button" onClick={() => setYm(addMonths(ym, -1))} aria-label="Previous month">
+                  <Icon name="left" size={16} />
+                </button>
+                <span className="watching-month">{monthLabel(ym)}</span>
+                <button type="button" className="icon-button" onClick={() => setYm(addMonths(ym, 1))} aria-label="Next month">
+                  <Icon name="right" size={16} />
+                </button>
+              </div>
+            )}
+          </>
         }
       />
 
@@ -78,73 +94,87 @@ export function WatchedView() {
         </div>
       </section>
 
-      <section className="recap-card">
-        <div className="recap-card-head">
-          <div>
-            <p className="eyebrow">Monthly recap</p>
-            <h2>{monthLabel(ym)}</h2>
+      {range === 'month' && (
+        <section className="recap-card">
+          <div className="recap-card-head">
+            <div>
+              <p className="eyebrow">Monthly recap</p>
+              <h2>{monthLabel(ym)}</h2>
+            </div>
+            <span className="recap-stamp">{stats.watched === 0 ? 'A quiet month' : `${stats.watched} film${stats.watched === 1 ? '' : 's'} in the dark`}</span>
           </div>
-          <span className="recap-stamp">{stats.watched === 0 ? 'A quiet month' : `${stats.watched} film${stats.watched === 1 ? '' : 's'} in the dark`}</span>
-        </div>
-        <div className="recap-numbers">
-          <div>
-            <strong>{stats.watched}</strong>
-            <span>watched</span>
+          <div className="recap-numbers">
+            <div>
+              <strong>{stats.watched}</strong>
+              <span>watched</span>
+            </div>
+            <div>
+              <strong>{stats.scheduled}</strong>
+              <span>planned</span>
+            </div>
+            <div>
+              <strong>{stats.avgRating ?? '—'}</strong>
+              <span>avg stars</span>
+            </div>
+            <div>
+              <strong>{Math.round(stats.minutes / 60) || 0}</strong>
+              <span>hours</span>
+            </div>
+            <div>
+              <strong>{stats.nights}</strong>
+              <span>movie nights</span>
+            </div>
           </div>
-          <div>
-            <strong>{stats.scheduled}</strong>
-            <span>planned</span>
+          <p className="recap-line">
+            {stats.topGenre ? (
+              <>The month leaned <strong>{stats.topGenre.toLowerCase()}</strong>. </>
+            ) : (
+              <>No genre has claimed the month yet. </>
+            )}
+            {stats.upcoming > 0 ? `${stats.upcoming} film${stats.upcoming === 1 ? '' : 's'} still waiting on the calendar.` : 'Nothing left on this month’s calendar.'}
+          </p>
+          <div className="recap-members">
+            {members.map((member) => (
+              <span key={member.id} className="recap-member">
+                <Avatar user={member} size={20} /> {member.name}
+              </span>
+            ))}
           </div>
-          <div>
-            <strong>{stats.avgRating ?? '—'}</strong>
-            <span>avg stars</span>
-          </div>
-          <div>
-            <strong>{Math.round(stats.minutes / 60) || 0}</strong>
-            <span>hours</span>
-          </div>
-          <div>
-            <strong>{stats.nights}</strong>
-            <span>movie nights</span>
-          </div>
-        </div>
-        <p className="recap-line">
-          {stats.topGenre ? (
-            <>The month leaned <strong>{stats.topGenre.toLowerCase()}</strong>. </>
-          ) : (
-            <>No genre has claimed the month yet. </>
-          )}
-          {stats.upcoming > 0 ? `${stats.upcoming} film${stats.upcoming === 1 ? '' : 's'} still waiting on the calendar.` : 'Nothing left on this month’s calendar.'}
-        </p>
-        <div className="recap-members">
-          {members.map((member) => (
-            <span key={member.id} className="recap-member">
-              <Avatar user={member} size={20} /> {member.name}
-            </span>
-          ))}
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className="watched-list">
         <div className="result-head">
-          <h2 className="rail-title">Seen in {monthLabel(ym)}</h2>
-          <span className="muted small">{monthWatched.length} film{monthWatched.length === 1 ? '' : 's'}</span>
+          <h2 className="rail-title">{range === 'all' ? 'Every film we’ve seen' : `Seen in ${monthLabel(ym)}`}</h2>
+          <span className="muted small">{visibleWatched.length} film{visibleWatched.length === 1 ? '' : 's'}</span>
         </div>
 
-        {monthWatched.length === 0 ? (
+        {visibleWatched.length === 0 ? (
           <EmptyState
             icon={<Icon name="eye" size={26} />}
-            title="No films watched this month"
-            body="Once a movie night is over, mark the film as watched and it will land here with your reactions."
+            title={range === 'all' ? 'No films watched yet' : 'No films watched this month'}
+            body={
+              range === 'all'
+                ? 'Once a movie night is over, mark the film as watched and it will land here with your reactions.'
+                : watchedAll.length > 0
+                  ? 'Nothing in this month — switch to All time to see every film the club has watched.'
+                  : 'Once a movie night is over, mark the film as watched and it will land here with your reactions.'
+            }
             action={
-              <button type="button" className="btn btn-ghost btn-small" onClick={() => navigate('/calendar')}>
-                <Icon name="calendar" size={14} /> Open the calendar
-              </button>
+              range === 'month' && watchedAll.length > 0 ? (
+                <button type="button" className="btn btn-ghost btn-small" onClick={() => setRange('all')}>
+                  <Icon name="eye" size={14} /> Show all time
+                </button>
+              ) : (
+                <button type="button" className="btn btn-ghost btn-small" onClick={() => navigate('/calendar')}>
+                  <Icon name="calendar" size={14} /> Open the calendar
+                </button>
+              )
             }
           />
         ) : (
           <ul className="watched-rows">
-            {monthWatched.map((entry) => (
+            {visibleWatched.map((entry) => (
               <li key={entry.id}>
                 <button type="button" className="watched-row" onClick={() => openEntry(entry.id)}>
                   <span className="watched-poster">
