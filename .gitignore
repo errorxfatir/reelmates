@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-worker/
+freebuff-sites-build/
+
+# Local Cloudflare state (D1 replicas, caches)
+.wrangler/
+
+# Secrets and credentials — never commit any of these
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials.json
+
+# Keep the documented template, which holds no values
+!.dev.vars.example
+
+# Logs and local QA artifacts
+*.log
+logs/
+.logs/
+artifacts/
+
+# Agent / editor tooling
+.claude/
+.mcp.json
+
+# OS noise
+.DS_Store
+Thumbs.db

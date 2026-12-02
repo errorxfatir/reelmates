@@ -1,0 +1,18 @@
+# Copy this file to `.dev.vars` (gitignored) before running the Worker locally.
+# Values supplied here are never committed. Hosted deployments set the same names
+# as secrets on the site instead.
+
+# TMDB — v3 API key or v4 read access token. Without it, search uses the bundled
+# 73-film catalogue with real posters and metadata; with it, search is live.
+TMDB_API_KEY=
+
+# Web Push (optional, local development only)
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_KEY=
+VAPID_SUBJECT=mailto:you@example.com
+
+# LiveKit (optional) — only the Cinema "host broadcast" mode needs these.
+# Synchronized-source screenings work without them.
+LIVEKIT_URL=
+LIVEKIT_API_KEY=
+LIVEKIT_API_SECRET=

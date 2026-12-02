@@ -1,0 +1,1289 @@
+{
+  "rows": [
+    {
+      "title": "Cozy nights in",
+      "ids": [
+        120467,
+        313369,
+        76,
+        331482,
+        666277,
+        194
+      ]
+    },
+    {
+      "title": "Critics’ picks",
+      "ids": [
+        496243,
+        976893,
+        915935,
+        531428,
+        376867,
+        705996
+      ]
+    },
+    {
+      "title": "Big-screen spectacle",
+      "ids": [
+        693134,
+        27205,
+        157336,
+        76341,
+        324857,
+        361743
+      ]
+    },
+    {
+      "title": "Cinema classics",
+      "ids": [
+        238,
+        278,
+        680,
+        129,
+        1891,
+        329
+      ]
+    },
+    {
+      "title": "Late-night thrills",
+      "ids": [
+        807,
+        274,
+        503919,
+        419430,
+        670,
+        933260
+      ]
+    },
+    {
+      "title": "Award season",
+      "ids": [
+        872585,
+        792307,
+        1064213,
+        467244,
+        674324,
+        815904
+      ]
+    },
+    {
+      "title": "Feel-good picks",
+      "ids": [
+        354912,
+        508442,
+        1184918,
+        346698,
+        13,
+        120467
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "movie_id": 27205,
+      "title": "Inception",
+      "year": 2010,
+      "runtime": 148,
+      "rating": 8.4,
+      "release_date": "2010-07-15",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Crime"
+      ],
+      "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+      "poster": "/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
+      "backdrop": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "wiki": "Inception"
+    },
+    {
+      "movie_id": 120467,
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "runtime": 100,
+      "rating": 8,
+      "release_date": "2014-02-08",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "overview": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+      "poster": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+      "backdrop": "/jK65srQczOKTpW62wPxwwKztGgE.jpg",
+      "wiki": "The Grand Budapest Hotel"
+    },
+    {
+      "movie_id": 496243,
+      "title": "Parasite",
+      "year": 2019,
+      "runtime": 133,
+      "rating": 8.5,
+      "release_date": "2019-05-30",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Drama"
+      ],
+      "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+      "poster": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "backdrop": "/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+      "wiki": "Parasite (2019 film)"
+    },
+    {
+      "movie_id": 129,
+      "title": "Spirited Away",
+      "year": 2001,
+      "runtime": 125,
+      "rating": 8.5,
+      "release_date": "2001-07-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
+      "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+      "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "backdrop": "/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+      "wiki": "Spirited Away"
+    },
+    {
+      "movie_id": 693134,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "runtime": 167,
+      "rating": 8.1,
+      "release_date": "2024-02-27",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "wiki": "Dune: Part Two"
+    },
+    {
+      "movie_id": 313369,
+      "title": "La La Land",
+      "year": 2016,
+      "runtime": 129,
+      "rating": 7.9,
+      "release_date": "2016-12-01",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "overview": "Mia, an aspiring actress, serves lattes to movie stars in between auditions and Sebastian, a jazz musician, scrapes by playing cocktail party gigs in dingy bars, but as success mounts they are faced with decisions that begin to fray the fragile fabric of their love affair, and the dreams they worked so hard to maintain in each other threaten to rip them apart.",
+      "poster": "/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "backdrop": "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+      "wiki": "La La Land"
+    },
+    {
+      "movie_id": 545611,
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "runtime": 140,
+      "rating": 7.7,
+      "release_date": "2022-03-24",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "overview": "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save what's important to her by connecting with the lives she could have led in other universes.",
+      "poster": "/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+      "backdrop": "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "wiki": "Everything Everywhere All at Once"
+    },
+    {
+      "movie_id": 278,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "runtime": 142,
+      "rating": 8.7,
+      "release_date": "1994-09-23",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
+      "poster": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "backdrop": "/pNjh59JSxChQktamG3LMp9ZoQzp.jpg",
+      "wiki": "The Shawshank Redemption"
+    },
+    {
+      "movie_id": 680,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "runtime": 154,
+      "rating": 8.5,
+      "release_date": "1994-09-10",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
+      "poster": "/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+      "backdrop": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "wiki": "Pulp Fiction"
+    },
+    {
+      "movie_id": 244786,
+      "title": "Whiplash",
+      "year": 2014,
+      "runtime": 107,
+      "rating": 8.4,
+      "release_date": "2014-10-10",
+      "genres": [
+        "Drama",
+        "Music",
+        "Thriller"
+      ],
+      "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+      "poster": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+      "backdrop": "/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "wiki": "Whiplash (2014 film)"
+    },
+    {
+      "movie_id": 329865,
+      "title": "Arrival",
+      "year": 2016,
+      "runtime": 116,
+      "rating": 7.6,
+      "release_date": "2016-11-10",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "overview": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
+      "poster": "/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+      "backdrop": "/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+      "wiki": "Arrival (film)"
+    },
+    {
+      "movie_id": 335984,
+      "title": "Blade Runner 2049",
+      "year": 2017,
+      "runtime": 164,
+      "rating": 7.6,
+      "release_date": "2017-10-04",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
+      "poster": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "backdrop": "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+      "wiki": "Blade Runner 2049"
+    },
+    {
+      "movie_id": 398818,
+      "title": "Call Me by Your Name",
+      "year": 2017,
+      "runtime": 132,
+      "rating": 8.1,
+      "release_date": "2017-10-01",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "overview": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
+      "poster": "/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
+      "backdrop": "/4Xh2a1WeTp6b8Ksvug0pAMbX3dT.jpg",
+      "wiki": "Call Me by Your Name (film)"
+    },
+    {
+      "movie_id": 546554,
+      "title": "Knives Out",
+      "year": 2019,
+      "runtime": 131,
+      "rating": 7.8,
+      "release_date": "2019-11-27",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "overview": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate. From Harlan's dysfunctional family to his devoted staff, Blanc sifts through a web of red herrings and self-serving lies to uncover the truth behind Harlan's untimely death.",
+      "poster": "/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+      "backdrop": "/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "wiki": "Knives Out"
+    },
+    {
+      "movie_id": 531428,
+      "title": "Portrait of a Lady on Fire",
+      "year": 2019,
+      "runtime": 121,
+      "rating": 8.1,
+      "release_date": "2019-09-06",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+      "poster": "/rUDuOKpkKBHxx41BScqKej72iT3.jpg",
+      "backdrop": "/ivJ5UzT6IzucLVfbZwCCwiJJoBz.jpg",
+      "wiki": "Portrait of a Lady on Fire"
+    },
+    {
+      "movie_id": 666277,
+      "title": "Past Lives",
+      "year": 2023,
+      "runtime": 106,
+      "rating": 7.7,
+      "release_date": "2023-06-02",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "After decades apart, childhood friends Nora and Hae Sung are reunited in New York for one fateful weekend as they confront notions of destiny, love, and the choices that make a life.",
+      "poster": "/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+      "backdrop": "/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
+      "wiki": "Past Lives (film)"
+    },
+    {
+      "movie_id": 238,
+      "title": "The Godfather",
+      "year": 1972,
+      "runtime": 175,
+      "rating": 8.7,
+      "release_date": "1972-03-14",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+      "poster": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "backdrop": "/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+      "wiki": "The Godfather"
+    },
+    {
+      "movie_id": 372058,
+      "title": "Your Name.",
+      "year": 2016,
+      "runtime": 106,
+      "rating": 8.5,
+      "release_date": "2016-07-01",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Drama"
+      ],
+      "overview": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other.",
+      "poster": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+      "backdrop": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+      "wiki": "Your Name"
+    },
+    {
+      "movie_id": 76,
+      "title": "Before Sunrise",
+      "year": 1995,
+      "runtime": 101,
+      "rating": 8,
+      "release_date": "1995-01-27",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+      "poster": "/kf1Jb1c2JAOqjuzA3H4oDM263uB.jpg",
+      "backdrop": "/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+      "wiki": "Before Sunrise"
+    },
+    {
+      "movie_id": 76341,
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "runtime": 121,
+      "rating": 7.6,
+      "release_date": "2015-05-13",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "overview": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+      "poster": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+      "backdrop": "/gqrnQA6Xppdl8vIb2eJc58VC1tW.jpg",
+      "wiki": "Mad Max: Fury Road"
+    },
+    {
+      "movie_id": 331482,
+      "title": "Little Women",
+      "year": 2019,
+      "runtime": 135,
+      "rating": 7.9,
+      "release_date": "2019-12-25",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+      "poster": "/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
+      "backdrop": "/lqxxwTRk0l7CubY6JkJdhnwJEkn.jpg",
+      "wiki": "Little Women (2019 film)"
+    },
+    {
+      "movie_id": 157336,
+      "title": "Interstellar",
+      "year": 2014,
+      "runtime": 169,
+      "rating": 8.5,
+      "release_date": "2014-11-04",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+      "poster": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "wiki": "Interstellar (film)"
+    },
+    {
+      "movie_id": 324857,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "runtime": 117,
+      "rating": 8.4,
+      "release_date": "2018-12-06",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+      "poster": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "backdrop": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "wiki": "Spider-Man: Into the Spider-Verse"
+    },
+    {
+      "movie_id": 872585,
+      "title": "Oppenheimer",
+      "year": 2023,
+      "runtime": 181,
+      "rating": 8,
+      "release_date": "2023-07-19",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+      "poster": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "wiki": "Oppenheimer (film)"
+    },
+    {
+      "movie_id": 976893,
+      "title": "Perfect Days",
+      "year": 2023,
+      "runtime": 124,
+      "rating": 7.8,
+      "release_date": "2023-11-10",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Hirayama is content with his life as a toilet cleaner in Tokyo. Outside of his structured routine, he cherishes music on cassette tapes, books, and taking photos of trees. Through unexpected encounters, he reflects on finding beauty in the world.",
+      "poster": "/tvUHVSTJV9ITON3oyHaWp7oaAc8.jpg",
+      "backdrop": "/7WBIaphEm09Z8WFBo85kWGxYYkk.jpg",
+      "wiki": "Perfect Days"
+    },
+    {
+      "movie_id": 915935,
+      "title": "Anatomy of a Fall",
+      "year": 2023,
+      "runtime": 151,
+      "rating": 7.5,
+      "release_date": "2023-08-23",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Crime"
+      ],
+      "overview": "A woman is suspected of her husband's murder, and their blind son faces a moral dilemma as the sole witness.",
+      "poster": "/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg",
+      "backdrop": "/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
+      "wiki": "Anatomy of a Fall"
+    },
+    {
+      "movie_id": 321612,
+      "title": "Beauty and the Beast",
+      "year": 2017,
+      "runtime": 129,
+      "rating": 7,
+      "release_date": "2017-03-16",
+      "genres": [
+        "Family",
+        "Fantasy",
+        "Romance"
+      ],
+      "overview": "A live-action adaptation of Disney's version of the classic tale of a cursed prince and a beautiful young woman who helps him break the spell.",
+      "poster": "/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
+      "backdrop": "/uU1Mt4JWhDvl4vKb3AfxNsorkoM.jpg",
+      "wiki": "Beauty and the Beast (2017 film)"
+    },
+    {
+      "movie_id": 1891,
+      "title": "The Empire Strikes Back",
+      "year": 1980,
+      "runtime": 124,
+      "rating": 8.4,
+      "release_date": "1980-05-20",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "overview": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more determined than ever to capture Luke. Meanwhile, rebel leader Princess Leia, cocky Han Solo, Chewbacca, and droids C-3PO and R2-D2 are thrown into various stages of capture, betrayal and despair.",
+      "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+      "backdrop": "/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+      "wiki": "The Empire Strikes Back"
+    },
+    {
+      "movie_id": 155,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "runtime": 152,
+      "rating": 8.5,
+      "release_date": "2008-07-16",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+      "poster": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "backdrop": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "wiki": "The Dark Knight"
+    },
+    {
+      "movie_id": 550,
+      "title": "Fight Club",
+      "year": 1999,
+      "runtime": 139,
+      "rating": 8.4,
+      "release_date": "1999-10-15",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+      "poster": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "backdrop": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+      "wiki": "Fight Club"
+    },
+    {
+      "movie_id": 13,
+      "title": "Forrest Gump",
+      "year": 1994,
+      "runtime": 142,
+      "rating": 8.5,
+      "release_date": "1994-06-23",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+      "poster": "/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+      "backdrop": "/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "wiki": "Forrest Gump"
+    },
+    {
+      "movie_id": 603,
+      "title": "The Matrix",
+      "year": 1999,
+      "runtime": 136,
+      "rating": 8.3,
+      "release_date": "1999-03-31",
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+      "poster": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+      "backdrop": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "wiki": "The Matrix"
+    },
+    {
+      "movie_id": 769,
+      "title": "Goodfellas",
+      "year": 1990,
+      "runtime": 145,
+      "rating": 8.5,
+      "release_date": "1990-09-12",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "overview": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+      "poster": "/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+      "backdrop": "/gILte6Zd7m1YneIr6MVhh30S9pr.jpg",
+      "wiki": "Goodfellas"
+    },
+    {
+      "movie_id": 807,
+      "title": "Seven",
+      "year": 1995,
+      "runtime": 127,
+      "rating": 8.4,
+      "release_date": "1995-09-22",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "overview": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+      "poster": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
+      "backdrop": "/i5H7zusQGsysGQ8i6P361Vnr0n2.jpg",
+      "wiki": "Seven (1995 film)"
+    },
+    {
+      "movie_id": 274,
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "runtime": 119,
+      "rating": 8.3,
+      "release_date": "1991-02-14",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "overview": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
+      "poster": "/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+      "backdrop": "/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+      "wiki": "The Silence of the Lambs (film)"
+    },
+    {
+      "movie_id": 329,
+      "title": "Jurassic Park",
+      "year": 1993,
+      "runtime": 127,
+      "rating": 8,
+      "release_date": "1993-06-11",
+      "genres": [
+        "Adventure",
+        "Science Fiction"
+      ],
+      "overview": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
+      "poster": "/d9mtMGQDLANKieb9PbD3yK7xxzo.jpg",
+      "backdrop": "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+      "wiki": "Jurassic Park (film)"
+    },
+    {
+      "movie_id": 597,
+      "title": "Titanic",
+      "year": 1997,
+      "runtime": 194,
+      "rating": 7.9,
+      "release_date": "1997-12-18",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+      "poster": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "backdrop": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+      "wiki": "Titanic (1997 film)"
+    },
+    {
+      "movie_id": 98,
+      "title": "Gladiator",
+      "year": 2000,
+      "runtime": 155,
+      "rating": 8.2,
+      "release_date": "2000-05-04",
+      "genres": [
+        "Action",
+        "Drama",
+        "Adventure"
+      ],
+      "overview": "After the death of Emperor Marcus Aurelius, his devious son takes power and demotes Maximus, one of Rome's most capable generals who Marcus preferred. Eventually, Maximus is forced to become a gladiator and battle to the death against other men for the amusement of paying audiences.",
+      "poster": "/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+      "backdrop": "/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
+      "wiki": "Gladiator (2000 film)"
+    },
+    {
+      "movie_id": 120,
+      "title": "The Fellowship of the Ring",
+      "year": 2001,
+      "runtime": 179,
+      "rating": 8.5,
+      "release_date": "2001-12-18",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+      "poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "backdrop": "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "wiki": "The Lord of the Rings: The Fellowship of the Ring"
+    },
+    {
+      "movie_id": 153,
+      "title": "Lost in Translation",
+      "year": 2003,
+      "runtime": 102,
+      "rating": 7.4,
+      "release_date": "2003-09-18",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "overview": "Two lost souls visiting Tokyo -- the young, neglected wife of a photographer and a washed-up movie star shooting a TV commercial -- find an odd solace and pensive freedom to be real in each other's company, away from their lives in America.",
+      "poster": "/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg",
+      "backdrop": "/6ITVHoipvxAS8luzKtHTbPaHLtT.jpg",
+      "wiki": "Lost in Translation (film)"
+    },
+    {
+      "movie_id": 38,
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "year": 2004,
+      "runtime": 108,
+      "rating": 8.1,
+      "release_date": "2004-03-19",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Romance"
+      ],
+      "overview": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+      "poster": "/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+      "backdrop": "/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "wiki": "Eternal Sunshine of the Spotless Mind"
+    },
+    {
+      "movie_id": 6977,
+      "title": "No Country for Old Men",
+      "year": 2007,
+      "runtime": 122,
+      "rating": 7.9,
+      "release_date": "2007-11-09",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Western"
+      ],
+      "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+      "poster": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+      "backdrop": "/gddUsvfyySrM5k8B8wwJy2VRlBx.jpg",
+      "wiki": "No Country for Old Men"
+    },
+    {
+      "movie_id": 7345,
+      "title": "There Will Be Blood",
+      "year": 2007,
+      "runtime": 158,
+      "rating": 8.1,
+      "release_date": "2007-12-26",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
+      "poster": "/fa0RDkAlCec0STeMNAhPaF89q6U.jpg",
+      "backdrop": "/9UAKA6ceZi6TgQwTAAMt7DWwYPI.jpg",
+      "wiki": "There Will Be Blood"
+    },
+    {
+      "movie_id": 37799,
+      "title": "The Social Network",
+      "year": 2010,
+      "runtime": 121,
+      "rating": 7.4,
+      "release_date": "2010-10-01",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "In 2003, Harvard undergrad and computer programmer Mark Zuckerberg begins work on a new concept that eventually turns into the global social network known as Facebook. Six years later, Mark is one of the youngest billionaires ever, but his unprecedented success leads to both personal and legal complications when he ends up on the receiving end of two lawsuits, one involving his former friend.",
+      "poster": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg",
+      "backdrop": "/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+      "wiki": "The Social Network"
+    },
+    {
+      "movie_id": 376867,
+      "title": "Moonlight",
+      "year": 2016,
+      "runtime": 112,
+      "rating": 7.4,
+      "release_date": "2016-10-21",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "The tender, heartbreaking story of a young man’s struggle to find himself, told across three defining chapters in his life as he experiences the ecstasy, pain, and beauty of falling in love, while grappling with his own sexuality.",
+      "poster": "/qLnfEmPrDjJfPyyddLJPkXmshkp.jpg",
+      "backdrop": "/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
+      "wiki": "Moonlight (2016 film)"
+    },
+    {
+      "movie_id": 419430,
+      "title": "Get Out",
+      "year": 2017,
+      "runtime": 104,
+      "rating": 7.6,
+      "release_date": "2017-02-24",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Horror"
+      ],
+      "overview": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
+      "poster": "/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+      "backdrop": "/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+      "wiki": "Get Out"
+    },
+    {
+      "movie_id": 391713,
+      "title": "Lady Bird",
+      "year": 2017,
+      "runtime": 94,
+      "rating": 7.2,
+      "release_date": "2017-09-01",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "overview": "Lady Bird McPherson, a strong willed, deeply opinionated, artistic 17 year old comes of age in Sacramento. Her relationship with her mother and her upbringing are questioned and tested as she plans to head off to college.",
+      "poster": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
+      "backdrop": "/gDcu0DkF7atjWbJtfpw43yZrNoq.jpg",
+      "wiki": "Lady Bird (film)"
+    },
+    {
+      "movie_id": 354912,
+      "title": "Coco",
+      "year": 2017,
+      "runtime": 105,
+      "rating": 8.2,
+      "release_date": "2017-10-27",
+      "genres": [
+        "Family",
+        "Animation",
+        "Music",
+        "Adventure"
+      ],
+      "overview": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+      "poster": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "backdrop": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "wiki": "Coco (2017 film)"
+    },
+    {
+      "movie_id": 426426,
+      "title": "Roma",
+      "year": 2018,
+      "runtime": 135,
+      "rating": 7.6,
+      "release_date": "2018-11-21",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "In 1970s Mexico City, two domestic workers help a mother of four while her husband is away for an extended period of time.",
+      "poster": "/dtIIyQyALk57ko5bjac7hi01YQ.jpg",
+      "backdrop": "/zl9uqCl5iUSb50sTk2BPzw6bJnU.jpg",
+      "wiki": "Roma (2018 film)"
+    },
+    {
+      "movie_id": 475557,
+      "title": "Joker",
+      "year": 2019,
+      "runtime": 122,
+      "rating": 8.1,
+      "release_date": "2019-10-01",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+      "poster": "/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "backdrop": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "wiki": "Joker (2019 film)"
+    },
+    {
+      "movie_id": 466272,
+      "title": "Once Upon a Time in Hollywood",
+      "year": 2019,
+      "runtime": 162,
+      "rating": 7.4,
+      "release_date": "2019-07-24",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "overview": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
+      "poster": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+      "backdrop": "/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+      "wiki": "Once Upon a Time in Hollywood"
+    },
+    {
+      "movie_id": 503919,
+      "title": "The Lighthouse",
+      "year": 2019,
+      "runtime": 109,
+      "rating": 7.5,
+      "release_date": "2019-10-18",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Thriller"
+      ],
+      "overview": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
+      "poster": "/dwXmOYJVM1VIkkSXHY5zYSaLJLC.jpg",
+      "backdrop": "/sYLzRuEcwSz0L1Z92wQNrETHU9O.jpg",
+      "wiki": "The Lighthouse (2019 film)"
+    },
+    {
+      "movie_id": 502033,
+      "title": "Sound of Metal",
+      "year": 2020,
+      "runtime": 121,
+      "rating": 7.7,
+      "release_date": "2020-11-20",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "overview": "Metal drummer Ruben begins to lose his hearing. When a doctor tells him his condition will worsen, he thinks his career and life is over. His girlfriend Lou checks the former addict into a rehab for the deaf hoping it will prevent a relapse and help him adapt to his new life. After being welcomed and accepted just as he is, Ruben must choose between his new normal and the life he once knew.",
+      "poster": "/3178oOJKKPDeQ2legWQvMPpllv.jpg",
+      "backdrop": "/7b5R8FfGUzlxfhOkPpL3xyIeuyF.jpg",
+      "wiki": "Sound of Metal"
+    },
+    {
+      "movie_id": 581734,
+      "title": "Nomadland",
+      "year": 2021,
+      "runtime": 108,
+      "rating": 7.2,
+      "release_date": "2021-01-29",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "A woman in her sixties embarks on a journey through the western United States after losing everything in the Great Recession, living as a van-dwelling modern-day nomad.",
+      "poster": "/8Vc5EOUEIF1EUXuX9eLFf7BvN3P.jpg",
+      "backdrop": "/563sRDK3rZS31TXCdTY4lfcwrNK.jpg",
+      "wiki": "Nomadland"
+    },
+    {
+      "movie_id": 508442,
+      "title": "Soul",
+      "year": 2020,
+      "runtime": 101,
+      "rating": 8.1,
+      "release_date": "2020-12-25",
+      "genres": [
+        "Animation",
+        "Family",
+        "Drama",
+        "Music",
+        "Fantasy"
+      ],
+      "overview": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful audition at the Half Note Club, he suddenly gets into an accident that separates his soul from his body and is transported to the You Seminar, a center in which souls develop and gain passions before being transported to a newborn child. Joe must enlist help from the other souls-in-training, like 22, a soul who has spent eons in the You Seminar, in order to get back to Earth.",
+      "poster": "/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg",
+      "backdrop": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+      "wiki": "Soul (2020 film)"
+    },
+    {
+      "movie_id": 758866,
+      "title": "Drive My Car",
+      "year": 2021,
+      "runtime": 179,
+      "rating": 7.4,
+      "release_date": "2021-08-18",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Yusuke Kafuku, a stage actor and director, still unable, after two years, to cope with the loss of his beloved wife, accepts to direct Uncle Vanya at a theater festival in Hiroshima. There he meets Misaki, an introverted young woman, appointed to drive his car. In between rides, secrets from the past and heartfelt confessions will be unveiled.",
+      "poster": "/znXps7wPyYq8UDCfeyO2vfEIeRS.jpg",
+      "backdrop": "/r6aqhlmJmu8Dv5E7QYEruaEXKYm.jpg",
+      "wiki": "Drive My Car (film)"
+    },
+    {
+      "movie_id": 414906,
+      "title": "The Batman",
+      "year": 2022,
+      "runtime": 177,
+      "rating": 7.7,
+      "release_date": "2022-03-01",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+      "poster": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "wiki": "The Batman"
+    },
+    {
+      "movie_id": 361743,
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "runtime": 131,
+      "rating": 8.2,
+      "release_date": "2022-05-21",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "overview": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen.",
+      "poster": "/n0YuM4f5lvGAP6MAW2kBIzugXnc.jpg",
+      "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "wiki": "Top Gun: Maverick"
+    },
+    {
+      "movie_id": 965150,
+      "title": "Aftersun",
+      "year": 2022,
+      "runtime": 101,
+      "rating": 7.7,
+      "release_date": "2022-10-21",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier. Memories fill the gaps between camcorder footages as she tries to reconcile the father she knew with the troubled man she didn't.",
+      "poster": "/evKz85EKouVbIr51zy5fOtpNRPg.jpg",
+      "backdrop": "/4jdduww9j5RyzO4ITRcuBFhqNN1.jpg",
+      "wiki": "Aftersun"
+    },
+    {
+      "movie_id": 674324,
+      "title": "The Banshees of Inisherin",
+      "year": 2022,
+      "runtime": 114,
+      "rating": 7.5,
+      "release_date": "2022-10-20",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "overview": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
+      "poster": "/4yFG6cSPaCaPhyJ1vtGOtMD1lgh.jpg",
+      "backdrop": "/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
+      "wiki": "The Banshees of Inisherin"
+    },
+    {
+      "movie_id": 346698,
+      "title": "Barbie",
+      "year": 2023,
+      "runtime": 114,
+      "rating": 6.9,
+      "release_date": "2023-07-19",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
+      "poster": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "backdrop": "/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "wiki": "Barbie (film)"
+    },
+    {
+      "movie_id": 792307,
+      "title": "Poor Things",
+      "year": 2023,
+      "runtime": 141,
+      "rating": 7.6,
+      "release_date": "2023-12-07",
+      "genres": [
+        "Science Fiction",
+        "Romance",
+        "Comedy"
+      ],
+      "overview": "Brought back to life by an unorthodox scientist, a young woman runs off with a lawyer on a whirlwind adventure across the continents. Free from the prejudices of her times, she grows steadfast in her purpose to stand for equality and liberation.",
+      "poster": "/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg",
+      "backdrop": "/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "wiki": "Poor Things (film)"
+    },
+    {
+      "movie_id": 467244,
+      "title": "The Zone of Interest",
+      "year": 2023,
+      "runtime": 105,
+      "rating": 7,
+      "release_date": "2023-12-15",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "overview": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+      "poster": "/hUu9zyZmDd8VZegKi1iK1Vk0RYS.jpg",
+      "backdrop": "/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
+      "wiki": "The Zone of Interest (film)"
+    },
+    {
+      "movie_id": 937287,
+      "title": "Challengers",
+      "year": 2024,
+      "runtime": 132,
+      "rating": 6.9,
+      "release_date": "2024-04-18",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "Tennis player turned coach Tashi has taken her husband, Art, and transformed him into a world-famous Major champion. To jolt him out of his recent losing streak, she signs him up for a \"Challenger\" event — close to the lowest level of pro tournament — where he finds himself standing across the net from his former best friend and Tashi's former boyfriend.",
+      "poster": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
+      "backdrop": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+      "wiki": "Challengers (film)"
+    },
+    {
+      "movie_id": 933260,
+      "title": "The Substance",
+      "year": 2024,
+      "runtime": 142,
+      "rating": 7.1,
+      "release_date": "2024-09-18",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "overview": "A fading celebrity decides to use a black market drug, a cell-replicating substance that temporarily creates a younger, better version of herself.",
+      "poster": "/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
+      "backdrop": "/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "wiki": "The Substance"
+    },
+    {
+      "movie_id": 1064213,
+      "title": "Anora",
+      "year": 2024,
+      "runtime": 139,
+      "rating": 7.1,
+      "release_date": "2024-10-14",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "overview": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
+      "poster": "/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+      "backdrop": "/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+      "wiki": "Anora"
+    },
+    {
+      "movie_id": 1184918,
+      "title": "The Wild Robot",
+      "year": 2024,
+      "runtime": 102,
+      "rating": 8.3,
+      "release_date": "2024-09-12",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "overview": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose.",
+      "poster": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "wiki": "The Wild Robot"
+    },
+    {
+      "movie_id": 194,
+      "title": "Amélie",
+      "year": 2001,
+      "runtime": 122,
+      "rating": 7.9,
+      "release_date": "2001-04-25",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "overview": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+      "poster": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+      "backdrop": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "wiki": "Amélie"
+    },
+    {
+      "movie_id": 1417,
+      "title": "Pan’s Labyrinth",
+      "year": 2006,
+      "runtime": 118,
+      "rating": 7.8,
+      "release_date": "2006-10-11",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "War"
+      ],
+      "overview": "In post–civil war Spain, 10-year-old Ofelia moves with her pregnant mother to live under the control of her cruel stepfather. Drawn into a mysterious labyrinth, she meets a faun who reveals that she may be a lost princess from an underground kingdom. To return to her true father, she must complete a series of surreal and perilous tasks that blur the line between reality and fantasy.",
+      "poster": "/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+      "backdrop": "/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
+      "wiki": "Pan's Labyrinth"
+    },
+    {
+      "movie_id": 843,
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "runtime": 99,
+      "rating": 8.1,
+      "release_date": "2000-09-29",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love.",
+      "poster": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "backdrop": "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "wiki": "In the Mood for Love"
+    },
+    {
+      "movie_id": 670,
+      "title": "Oldboy",
+      "year": 2003,
+      "runtime": 120,
+      "rating": 8.2,
+      "release_date": "2003-11-21",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "overview": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+      "poster": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg",
+      "backdrop": "/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+      "wiki": "Oldboy (2003 film)"
+    },
+    {
+      "movie_id": 505192,
+      "title": "Shoplifters",
+      "year": 2018,
+      "runtime": 120,
+      "rating": 7.8,
+      "release_date": "2018-06-02",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "overview": "In the outskirts of Tokyo, a poor but close-knit group living on the fringes of society survives through shoplifting and odd jobs. When Osamu and his son take in a neglected young girl, their already fragile existence begins to unravel. As the family grows attached to her, buried secrets surface, forcing them to confront the true meaning of love, belonging, and what makes a family.",
+      "poster": "/4nfRUOv3LX5zLn98WS1WqVBk9E9.jpg",
+      "backdrop": "/dVRkhmtDn3EiyhX6c9SfL7klCoU.jpg",
+      "wiki": "Shoplifters (film)"
+    },
+    {
+      "movie_id": 705996,
+      "title": "Decision to Leave",
+      "year": 2022,
+      "runtime": 139,
+      "rating": 7.3,
+      "release_date": "2022-06-29",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Romance"
+      ],
+      "overview": "From a mountain peak in South Korea, a man plummets to his death. Did he jump, or was he pushed? When detective Hae-joon arrives on the scene, he begins to suspect the dead man’s wife Seo-rae. But as he digs deeper into the investigation, he finds himself trapped in a web of deception and desire.",
+      "poster": "/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg",
+      "backdrop": "/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg",
+      "wiki": "Decision to Leave"
+    }
+  ]
+}
