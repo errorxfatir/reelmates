@@ -26,6 +26,7 @@ const NAV: { path: string; label: string; short: string; icon: IconName; match: 
   { path: '/watchlist', label: 'Watchlist', short: 'List', icon: 'bookmark', match: 'watchlist' },
   { path: '/discover', label: 'Discover', short: 'Discover', icon: 'compass', match: 'discover' },
   { path: '/watched', label: 'Watched', short: 'Watched', icon: 'eye', match: 'watched' },
+  { path: '/diary', label: 'Diary', short: 'Diary', icon: 'book', match: 'diary' },
   { path: '/cinema', label: 'Cinema', short: 'Cinema', icon: 'film', match: 'cinema' },
   { path: '/clubs', label: 'My Movie Clubs', short: 'Clubs', icon: 'users', match: 'clubs' },
   { path: '/profile', label: 'Profile', short: 'You', icon: 'user', match: 'profile' },
@@ -192,7 +193,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <main className="main">{children}</main>
 
       <nav className="bottom-nav" aria-label="Main">
-        {NAV.filter((item) => ['home', 'calendar', 'watchlist', 'discover', 'cinema', 'clubs'].includes(item.match)).map((item) => (
+        {NAV.filter((item) => ['home', 'calendar', 'watchlist', 'discover', 'diary', 'cinema', 'clubs'].includes(item.match)).map((item) => (
           <button
             key={item.path}
             type="button"

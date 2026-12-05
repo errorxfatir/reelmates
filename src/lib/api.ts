@@ -1,5 +1,5 @@
 import type {
-  Bootstrap, BrowseResult, CinemaMessage, CinemaSnapshot, CinemaToken, ClubPayload, Discovery, Entry, HabitPayload, Movie, NotificationsPayload, User, WatchStatus,
+  Bootstrap, BrowseResult, CinemaMessage, CinemaSnapshot, CinemaToken, ClubPayload,   DiaryEntry, DiaryMemo, DiaryPage, DiaryPayload, DiarySettings, Discovery, Entry, HabitPayload, Movie, NotificationsPayload, User, WatchStatus,
 } from './types'
 
 export class ApiError extends Error {
@@ -122,6 +122,27 @@ export const api = {
     request<{ ok: boolean }>(`/api/clubs/${clubId}/members/${userId}`, { method: 'PATCH', body: JSON.stringify({ role }) }),
   removeMember: (clubId: string, userId: string) =>
     request<{ ok: boolean }>(`/api/clubs/${clubId}/members/${userId}`, { method: 'DELETE' }),
+
+  diary: () => request<DiaryPayload>('/api/diary'),
+  createDiaryEntry: (input: Movie & { date: string; rating?: number | null; mood?: string; thoughts?: string; quote?: string; memory?: string; tags?: string[]; poster_rot?: number }) =>
+    request<{ entry: DiaryEntry }>('/api/diary/entries', { method: 'POST', body: JSON.stringify(input) }),
+  updateDiaryEntry: (
+    id: string,
+    patch: Partial<Pick<DiaryEntry, 'date' | 'rating' | 'mood' | 'thoughts' | 'quote' | 'memory' | 'tags' | 'poster_rot'>>,
+  ) => request<{ ok: boolean }>(`/api/diary/entries/${id}`, { method: 'PATCH', body: JSON.stringify(patch) }),
+  deleteDiaryEntry: (id: string) => request<{ ok: boolean }>(`/api/diary/entries/${id}`, { method: 'DELETE' }),
+  createDiaryPage: (input: { title?: string; date: string; body?: string; tags?: string[]; image?: string | null }) =>
+    request<{ page: DiaryPage }>('/api/diary/pages', { method: 'POST', body: JSON.stringify(input) }),
+  updateDiaryPage: (id: string, patch: Partial<Pick<DiaryPage, 'title' | 'date' | 'body' | 'tags' | 'image'>>) =>
+    request<{ ok: boolean }>(`/api/diary/pages/${id}`, { method: 'PATCH', body: JSON.stringify(patch) }),
+  deleteDiaryPage: (id: string) => request<{ ok: boolean }>(`/api/diary/pages/${id}`, { method: 'DELETE' }),
+  createDiaryMemo: (input: { entry_id?: string | null; page_id?: string | null; body?: string; color?: string; x?: number; y?: number; pinned?: boolean }) =>
+    request<{ memo: DiaryMemo }>('/api/diary/memos', { method: 'POST', body: JSON.stringify(input) }),
+  updateDiaryMemo: (id: string, patch: Partial<Pick<DiaryMemo, 'body' | 'color' | 'x' | 'y' | 'pinned'>>) =>
+    request<{ ok: boolean }>(`/api/diary/memos/${id}`, { method: 'PATCH', body: JSON.stringify(patch) }),
+  deleteDiaryMemo: (id: string) => request<{ ok: boolean }>(`/api/diary/memos/${id}`, { method: 'DELETE' }),
+  updateDiarySettings: (patch: Partial<DiarySettings>) =>
+    request<{ settings: DiarySettings }>('/api/diary/settings', { method: 'PATCH', body: JSON.stringify(patch) }),
 
   searchMovies: (query: string) => request<{ items: Movie[]; live: boolean }>(`/api/movies/search?q=${encodeURIComponent(query)}`),
   discover: () => request<Discovery>('/api/movies/discover'),

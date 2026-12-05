@@ -3,6 +3,7 @@ import { ensureSchema } from './schema'
 import { createRealtimeTicket, publishRealtime } from './realtime'
 import { browseMovies, discoverRows, movieDetails, searchMovies, tmdbEnabled } from './movies'
 import { cinemaApi, livekitEnabled } from './cinema'
+import { diaryApi } from './diary'
 import {
   deriveSecret,
   fromBase64,
@@ -929,6 +930,9 @@ async function api(request: Request, env: Env, ctx?: WaitUntil): Promise<Respons
 
   const cinemaResponse = await cinemaApi(request, env, user, ctx)
   if (cinemaResponse) return cinemaResponse
+
+  const diaryResponse = await diaryApi(request, env, user)
+  if (diaryResponse) return diaryResponse
 
   if (path === '/api/bootstrap' && method === 'GET') {
     return json(await bootstrap(env, user, url.searchParams.get('club')))

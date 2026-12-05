@@ -22,6 +22,7 @@ const CalendarView = lazy(() => import('./views/Calendar').then((module) => ({ d
 const WatchlistView = lazy(() => import('./views/Watchlist').then((module) => ({ default: module.WatchlistView })))
 const DiscoverView = lazy(() => import('./views/Discover').then((module) => ({ default: module.DiscoverView })))
 const WatchedView = lazy(() => import('./views/Watched').then((module) => ({ default: module.WatchedView })))
+const DiaryExperience = lazy(() => import('./diary/DiaryExperience').then((module) => ({ default: module.DiaryExperience })))
 const ClubsView = lazy(() => import('./views/Clubs').then((module) => ({ default: module.ClubsView })))
 const ProfileView = lazy(() => import('./views/Profile').then((module) => ({ default: module.ProfileView })))
 const CinemaView = lazy(() => import('./views/Cinema').then((module) => ({ default: module.CinemaView })))
@@ -40,6 +41,7 @@ function parseRoute(pathname: string, search = ''): Route {
   if (path === '/watchlist') return { name: 'watchlist' }
   if (path === '/discover') return { name: 'discover' }
   if (path === '/watched') return { name: 'watched' }
+  if (path === '/diary') return { name: 'diary' }
   if (path === '/cinema') return { name: 'cinema', messageId, clubId }
   if (path === '/clubs') return { name: 'clubs' }
   if (path === '/profile') return { name: 'profile' }
@@ -181,6 +183,7 @@ export default function App() {
       void import('./views/Watchlist')
       void import('./views/Discover')
       void import('./views/Watched')
+      void import('./diary/DiaryExperience')
       void import('./views/Clubs')
       void import('./views/Profile')
       void import('./components/MovieDrawer')
@@ -443,6 +446,18 @@ export default function App() {
     return (
       <AppContext.Provider value={value}>
         <Onboarding />
+        {toast && <Toast {...toast} onDone={() => setToast(null)} />}
+      </AppContext.Provider>
+    )
+  }
+
+  // The diary is its own world: no sidebar, no club chrome, just the book.
+  if (route.name === 'diary') {
+    return (
+      <AppContext.Provider value={value}>
+        <Suspense fallback={<div className="diary-route-splash" aria-label="Opening your journal" />}>
+          <DiaryExperience />
+        </Suspense>
         {toast && <Toast {...toast} onDone={() => setToast(null)} />}
       </AppContext.Provider>
     )

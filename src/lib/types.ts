@@ -213,6 +213,69 @@ export interface ClubPayload {
   activity: Activity[]
 }
 
+export interface DiaryEntry extends Movie {
+  id: string
+  date: string
+  rating: number | null
+  mood: string
+  thoughts: string
+  quote: string
+  memory: string
+  tags: string[]
+  poster_rot: number
+  created_at: string
+  updated_at: string
+}
+
+export interface DiaryPage {
+  id: string
+  title: string
+  date: string
+  body: string
+  tags: string[]
+  image: string | null
+  created_at: string
+  updated_at: string
+}
+
+export type MemoColor = 'cream' | 'yellow' | 'pink' | 'green'
+
+export interface DiaryMemo {
+  id: string
+  entry_id: string | null
+  page_id: string | null
+  body: string
+  color: MemoColor
+  x: number
+  y: number
+  pinned: boolean
+  created_at: string
+  updated_at: string
+}
+
+export type DiaryLeather = 'brown' | 'black' | 'burgundy' | 'green'
+export type DiaryRibbon = 'crimson' | 'gold' | 'emerald' | 'navy'
+export type DiaryPaper = 'cream' | 'ivory' | 'aged'
+export type DiaryFont = 'caveat' | 'kalam'
+
+export interface DiarySettings {
+  coverTitle: string
+  inscription: string
+  leather: DiaryLeather
+  ribbon: DiaryRibbon
+  paper: DiaryPaper
+  font: DiaryFont
+  sound: boolean
+  volume: number
+}
+
+export interface DiaryPayload {
+  entries: DiaryEntry[]
+  pages: DiaryPage[]
+  memos: DiaryMemo[]
+  settings: DiarySettings
+}
+
 export interface MovieRow {
   title: string
   items: Movie[]

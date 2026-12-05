@@ -3,7 +3,7 @@ import type { RealtimeStatus } from './realtime'
 import type { Activity, Bootstrap, Club, ClubPayload, ClubSummary, Entry, Member, Movie, Pick, User, WatchItem } from './types'
 
 export interface Route {
-  name: 'home' | 'calendar' | 'watchlist' | 'discover' | 'watched' | 'cinema' | 'clubs' | 'profile' | 'join'
+  name: 'home' | 'calendar' | 'watchlist' | 'discover' | 'watched' | 'diary' | 'cinema' | 'clubs' | 'profile' | 'join'
   code?: string
   entryId?: string
   messageId?: string
